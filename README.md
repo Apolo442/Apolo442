@@ -1,109 +1,64 @@
-<div align="center">
+<p align="center">
+  <img src="assets/terminal.svg" alt="apolo@fedora:~$ fastfetch — Mateus Sampaio, software engineer" width="100%"/>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=700&lines=Software+Engineer+%E2%80%A2+Fullstack+%26+AI;Building+scalable+solutions+end-to-end;Microservices+%7C+Automation+%7C+LLMs" alt="Typing SVG" />
+#### `$ cat ~/about.txt`
 
-</div>
+<pre>
+I build things end to end: from the API and the database to the UI, and the
+box it all runs on. Mostly TypeScript and Python, glued together with automation
+and LLMs where they actually pay off.
 
----
+My daily driver is Fedora, my homelab is a Debian box on Tailscale running
+bots, dashboards and game servers 24/7 under systemd. If it runs in a terminal,
+I probably have an alias for it.
+</pre>
 
-### Hey, I'm Mateus 👋
+#### `$ tree ~/stack`
 
-Computer Engineer with a solid **Full Stack** profile — specializing in systems integration, workflow automation, and AI.
+<pre>
+~/stack
+├── lang/     typescript  python  javascript  sql  c
+├── web/      next.js  react  node  fastify  prisma  tailwind
+├── data+ai/  postgres  sqlite  pandas  gemini  vertex-ai  local llms
+├── auto/     n8n  rest apis  webhooks  chrome extensions (mv3)  scrapers
+└── ops/      linux  bash  docker  systemd  nginx  tailscale  git  vercel
+</pre>
 
-My core belief: the most valuable skill is **abstracting complex problems**, not mastering a specific framework. I architect end-to-end solutions connecting web development, microservice orchestration, and LLMs.
+#### `$ ls -l ~/projects`
 
-- 🔭 Currently building **AI-powered fullstack systems**
-- ⚡ Strong background in **n8n**, **Docker**, **Vertex AI**
-- 🌍 Open to **remote opportunities**
+<pre>
+drwxr-xr-x  <a href="https://github.com/Apolo442/FinSwarm">finswarm/</a>               ts·py  7 LLM agents rating B3 stocks → buy/hold/sell
+drwxr-xr-x  <a href="https://github.com/Apolo442/yt-local-transcribe">yt-local-transcribe/</a>    py     local ASR consensus + verified local LLM
+drwxr-xr-x  <a href="https://github.com/Apolo442/Open-Finance-ETL">open-finance-etl/</a>       js     medallion pipeline, vertex ai, n8n, docker
+drwxr-xr-x  <a href="https://github.com/Apolo442/DroidMeter">droidmeter/</a>             ts     old android phone → desk metrics display
+drwxr-xr-x  <a href="https://github.com/Apolo442/mylocals">mylocals/</a>               py     TUI to find & manage localhost services
+drwxr-xr-x  <a href="https://github.com/Apolo442/pharma-erp">pharma-erp/</a>             ts     pharmacy ERP + POS, next.js, prisma
+drwxr-xr-x  <a href="https://github.com/Apolo442/shopee-review-auditor">shopee-review-auditor/</a>  js     mv3 ext hooking fetch() → clean datasets
+lrwxrwxrwx  <a href="https://github.com/Apolo442/esp32-c3-adblock">esp32-c3-adblock/</a>       c++    fork: DNS sinkhole on a $2 ESP32
+</pre>
 
-📍 Feira de Santana, BA — Brazil  
-🌐 **[mateussampaiodev.vercel.app](https://mateussampaiodev.vercel.app)**
+#### `$ git log --career --oneline`
 
-<br clear="right"/>
+<pre>
+<b>*</b> 2025-12..2026-02  infrastructure intern            @ União Médica  (hospital infra)
+<b>*</b> 2025-08..2026-01  analytics & automation engineer  @ H2M Data      (n8n, apis, docker)
+<b>*</b> 2023-09..HEAD     freelance developer              (web, automation, apis)
+<b>*</b> 2022-02..2025-12  b.eng. computer engineering      @ UNIFAN
+</pre>
 
----
+#### `$ gh stats --user apolo442`
 
-### 🛠️ Tech Stack
+<p align="center">
+  <img src="assets/stats.svg" alt="GitHub stats rendered as terminal output" width="100%"/>
+</p>
 
-**Frontend & Web**
+#### `$ cat ~/.contact`
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+<pre>
+mail      <a href="mailto:mateus.sramos77@gmail.com">mateus.sramos77@gmail.com</a>
+linkedin  <a href="https://www.linkedin.com/in/mateus-sampaio-0a297a205">/in/mateus-sampaio-0a297a205</a>
+web       <a href="https://mateussampaiodev.vercel.app">mateussampaiodev.vercel.app</a>
+</pre>
 
-**Backend & Automation**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white)
-
-**Data & AI**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-**DevOps & Infrastructure**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Stack | Link |
-|---------|-------------|-------|------|
-| **[Open Finance AI + ESG](https://github.com/Apolo442/Open-Finance-ETL)** | Open Finance ecosystem with **Medallion architecture** (Bronze→Silver→Gold), AI-powered credit scoring and automated ESG scoring via semantic analysis | `n8n` `Docker` `PostgreSQL` `Vertex AI` `Nginx` | — **[Repo Link ↗](https://github.com/Apolo442/Open-Finance-ETL)** |
-| **[Shopee Review Auditor](https://github.com/Apolo442/shopee-review-auditor)** | Chrome extension intercepting native fetch calls to capture hidden API JSONs — real-time sanitization, statistical audit and AI-ready prompt export | `JavaScript` `Manifest V3` `DOM Injection` | **[Chrome Store ↗](https://chromewebstore.google.com/detail/shopee-review-auditor-by/oeigipbbjopmhaimfcpcmgddbbfhakfn)** |
-| **[BotFinanças — Autonomous Agent](https://github.com/Apolo442)** | Autonomous financial agent with "Invisible UI" via Telegram — processes natural language with Gemini, generates real-time dashboards and persists data in Google Sheets | `n8n` `Gemini` `Telegram API` `Google Sheets` `QuickChart` | — |
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Apolo442&show_icons=true&theme=radical&include_all_commits=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Apolo442&layout=compact&langs_count=7&theme=radical&v=1" height="165"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Apolo442&theme=radical"/>
-
-</div>
-
----
-
-### 💼 Experience Snapshot
-
-```
-Engenheiro de Infraestrutura (Estágio) @ União Médica       Dec 2025 – Feb 2026
-
-Analytics & Automation Engineer (Volunteer) @ H2M Data      Aug 2025 – Jan 2026
-
-Developer (Freelancer)                                       Sep 2023 – Present
-```
-
----
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mateus-sampaio-0a297a205/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://mateussampaiodev.vercel.app)
-[![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mateus.sramos77@gmail.com)
-
-</div>
+<sub><code>[process exited with code 0]</code></sub>
